@@ -1,0 +1,13 @@
+# macOS / Python
+.DS_Store
+__pycache__/
+*.pyc
+
+# Environments and secrets
+.venv/
+.env
+
+# User data and downloaded models (large, personal or regenerated on first use)
+videos/
+outputs/
+models/

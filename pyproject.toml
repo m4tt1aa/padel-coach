@@ -1,0 +1,9 @@
+[project]
+name = "padel-coach"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "mediapipe>=0.10.14",
+    "numpy",
+    "ultralytics>=8.4.220",
+]
