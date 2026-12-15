@@ -1,5 +1,7 @@
 # Padel Coach
 
+> **Work in progress.** The pipeline runs end to end on real match videos. Shot detection, player tracking and the coaching rules are still being tuned, and things may change.
+
 Padel Coach is a local app that analyses a padel match filmed on a phone. It finds the player, tracks their body pose through the whole video, detects every shot, measures technique on each one, and turns the numbers into one clear thing to work on next session.
 
 Everything runs on your own computer. The server only listens on `127.0.0.1`, and videos never leave the machine.
